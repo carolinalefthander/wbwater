@@ -82,7 +82,7 @@
      font-feature-settings:"tnum"}
   td:first-child{text-align:left;color:var(--paper2)}
   td.v{font-weight:600;font-size:16px}
-  .dim{color:var(--paper3);font-size:13px}
+  .dim{color:var(--paper2);font-size:13px}
 
   /* record ------------------------------------------------------------ */
   .score{display:flex;gap:1px;background:var(--rule);margin-top:2px}
@@ -92,20 +92,26 @@
   .sl{display:block;font-size:11.5px;color:var(--paper3);margin-top:5px;
       line-height:1.35}
 
-  .sponsor{padding:20px 0;border-bottom:1px solid var(--rule)}
-  .sp-lab{font:400 10px/1 var(--disp);letter-spacing:.22em;text-transform:uppercase;
-          color:var(--paper3);margin-bottom:10px}
-  .sp-name{font:400 23px/1.05 var(--disp);text-transform:uppercase;color:var(--paper)}
-  .sp-tag{font-size:13.5px;color:var(--paper2);margin-top:5px}
-  .sp-logo{max-height:46px;max-width:190px;display:block;margin-bottom:8px}
-  a.sp-link{text-decoration:none;display:block}
+  /* A slim strip above the masthead. Top of the page is the slot worth
+     selling, but a boxed ad there would shout; a single line reads as a
+     credit and costs the forecast almost no vertical space. */
+  .sponsor:empty{display:none}
+  .sponsor{padding:11px 0 10px;border-bottom:1px solid var(--rule);
+           display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .sp-lab{font:400 9.5px/1 var(--disp);letter-spacing:.2em;text-transform:uppercase;
+          color:var(--paper3);white-space:nowrap}
+  .sp-name{font:400 15px/1 var(--disp);letter-spacing:.04em;
+           text-transform:uppercase;color:var(--paper)}
+  .sp-tag{font-size:12.5px;color:var(--paper3)}
+  .sp-logo{max-height:22px;max-width:120px;display:block}
+  a.sp-link{text-decoration:none;display:flex;align-items:center;gap:10px;
+            flex-wrap:wrap}
   a.sp-link:hover .sp-name{color:var(--teal)}
-  .sp-open{border:1px dashed var(--rule);border-radius:3px;padding:16px 18px;
-           text-align:center}
-  .sp-open .sp-h{font:400 15px/1.2 var(--disp);letter-spacing:.07em;
-                 text-transform:uppercase;color:var(--paper2)}
-  .sp-open p{font-size:12.5px;color:var(--paper3);margin:7px 0 0;line-height:1.55}
+  .sp-open{font-size:12.5px;color:var(--paper3)}
+  .sp-open b{font:400 10px/1 var(--disp);letter-spacing:.2em;
+             text-transform:uppercase;color:var(--paper2);margin-right:8px}
   .sp-open a{color:var(--teal)}
+  @media (max-width:520px){ .sp-tag,.sp-why{display:none} }
   footer{padding-top:20px;color:var(--paper3);font-size:12px;line-height:1.65}
   .err{border-left:3px solid #C25A52;padding-left:14px;color:#E8B4AE}
   @media (prefers-reduced-motion:no-preference){
@@ -117,15 +123,15 @@
 </head>
 <body>
 <div class="wrap">
+  <section id="sponsor" class="sponsor"></section>
+
   <header>
     <p class="place">Wrightsville Beach &middot; North Carolina</p>
     <h1>Water <em>Temperature</em></h1>
-    <p class="strap">Seven&#8209;day outlook, updated every morning.</p>
+    <p class="strap">Seven&#8209;day outlook, refreshed through the day.</p>
   </header>
 
   <div id="app"></div>
-
-  <section id="sponsor" class="sponsor"></section>
 
   <footer><p id="foot"></p></footer>
 </div>
@@ -176,8 +182,9 @@ function chart(data){
     lab += `<text x="${x(i)}" y="${H-13}" fill="${p.obs?"#EF9F27":"#AFA89C"}"
       font-size="11" font-family="Anton,sans-serif" letter-spacing=".06em"
       text-anchor="middle">${dayName(p.date).toUpperCase()}</text>
-      <text x="${x(i)}" y="${H-2}" fill="#5F6A6F" font-size="9"
-      font-family="Bitter,serif" text-anchor="middle">${short(p.date)}</text>`;
+      <text x="${x(i)}" y="${H-2}" fill="${p.obs?"#C9821F":"#8A8378"}"
+      font-size="10" font-family="Bitter,serif"
+      text-anchor="middle">${short(p.date)}</text>`;
   });
   const last = pts[pts.length-1];
   return `<svg viewBox="0 0 ${W} ${H}" role="img"
@@ -218,8 +225,9 @@ function render(d){
         <div class="temp">${now.toFixed(1)}<span>&#176;F</span></div>
         <div class="delta">${vs}</div>
       </div>
-      <p class="taken">Measured at the pier, ${t.toLocaleString([],
-        {weekday:"long", hour:"numeric", minute:"2-digit"})}.</p>
+      <p class="taken">Measured at the pier ${t.toLocaleString([],
+        {weekday:"short", month:"short", day:"numeric",
+         hour:"numeric", minute:"2-digit"})}.</p>
       <dl class="wear">
         <dt>What to wear</dt>
         <dd>${suitFor(now)}</dd>
@@ -297,15 +305,16 @@ fetch("sponsor.json",{cache:"no-cache"})
     var el=document.getElementById("sponsor"); if(!el) return;
     if(s&&s.name){
       var logo=s.logo?'<img class="sp-logo" src="'+s.logo+'" alt="">':"";
-      var tag=s.tagline?'<div class="sp-tag">'+s.tagline+'</div>':"";
-      var body='<div class="sp-lab">Presented by</div>'+logo+
-               '<div class="sp-name">'+s.name+'</div>'+tag;
+      var tag=s.tagline?'<span class="sp-tag">'+s.tagline+'</span>':"";
+      var body='<span class="sp-lab">Presented by</span>'+logo+
+               '<span class="sp-name">'+s.name+'</span>'+tag;
       el.innerHTML=s.url?'<a class="sp-link" href="'+s.url+'">'+body+'</a>':body;
     }else{
-      el.innerHTML='<div class="sp-open"><div class="sp-h">This space is open</div>'+
-        '<p>One local sponsor, shown on every page. No banners, no tracking, '+
-        'no clutter &mdash; just your name under the forecast.<br>'+
-        '<a href="mailto:'+((s&&s.contact)||"hello@wbwater.com")+'">Get in touch</a></p></div>';
+      el.innerHTML='<span class="sp-open"><b>This space is open</b>'+
+        '<span class="sp-why">One local sponsor, every page. '+
+        'No banners, no tracking. </span>'+
+        '<a href="mailto:'+((s&&s.contact)||"hello@wbwater.com")+
+        '">Get in touch</a></span>';
     }
   }).catch(function(){});
 </script>
