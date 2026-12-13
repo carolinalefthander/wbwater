@@ -112,6 +112,14 @@
              text-transform:uppercase;color:var(--paper2);margin-right:8px}
   .sp-open a{color:var(--teal)}
   @media (max-width:520px){ .sp-tag,.sp-why{display:none} }
+  /* Two products, one beach. The tab a reader is already on stays visible
+     but inert, so the pair reads as one site rather than two links. */
+  .tabs{display:flex;gap:2px;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+  .tabs a,.tabs span{font:400 12px/1 var(--disp);letter-spacing:.13em;
+        text-transform:uppercase;padding:11px 15px 10px;text-decoration:none;
+        color:var(--paper3);border-bottom:2px solid transparent;margin-bottom:-1px}
+  .tabs a:hover{color:var(--paper2)}
+  .tabs .on{color:var(--paper);border-bottom-color:var(--teal)}
   footer{padding-top:20px;color:var(--paper3);font-size:12px;line-height:1.65}
   .err{border-left:3px solid #C25A52;padding-left:14px;color:#E8B4AE}
   @media (prefers-reduced-motion:no-preference){
@@ -130,6 +138,12 @@
     <h1>Water <em>Temperature</em></h1>
     <p class="strap">Seven&#8209;day outlook, refreshed through the day.</p>
   </header>
+
+  <nav class="tabs">
+    <a href="https://carolinalefthander.github.io/wbsurf/">Surf</a>
+    <span class="on">Water temp</span>
+  </nav>
+
 
   <div id="app"></div>
 
