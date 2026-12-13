@@ -1,11 +1,11 @@
 {
- "issued_utc": "2026-12-13T19:01:44+00:00",
+ "issued_utc": "2026-12-13T19:31:36+00:00",
  "station": "JMPN7",
  "station_name": "Johnnie Mercers Pier",
  "nws_office": "ILM",
  "latest_ob": {
-  "time_utc": "2026-12-13T18:00:00+00:00",
-  "water_f": 59.0
+  "time_utc": "2026-12-13T18:30:00+00:00",
+  "water_f": 59.2
  },
  "init": {
   "date": "2026-12-13",
@@ -91,9 +91,9 @@
    "forecast_f": 59.0,
    "normal_f": 57.0,
    "anomaly_f": 2.0,
-   "air_mean_f": 65.6,
+   "air_mean_f": 65.2,
    "p25_f": 58.6,
-   "p75_f": 59.4,
+   "p75_f": 59.3,
    "p10_f": 58.2,
    "p90_f": 59.7
   },
@@ -103,11 +103,11 @@
    "forecast_f": 59.4,
    "normal_f": 56.8,
    "anomaly_f": 2.7,
-   "air_mean_f": 64.5,
+   "air_mean_f": 64.3,
    "p25_f": 58.9,
    "p75_f": 60.0,
    "p10_f": 58.3,
-   "p90_f": 60.6
+   "p90_f": 60.5
   },
   {
    "date": "2026-12-16",
@@ -115,7 +115,7 @@
    "forecast_f": 58.9,
    "normal_f": 56.5,
    "anomaly_f": 2.4,
-   "air_mean_f": 50.8,
+   "air_mean_f": 51.3,
    "p25_f": 58.2,
    "p75_f": 59.7,
    "p10_f": 57.5,
@@ -124,10 +124,10 @@
   {
    "date": "2026-12-17",
    "lead": 4,
-   "forecast_f": 58.1,
+   "forecast_f": 58.2,
    "normal_f": 56.3,
    "anomaly_f": 1.8,
-   "air_mean_f": 44.7,
+   "air_mean_f": 45.0,
    "p25_f": 57.3,
    "p75_f": 59.0,
    "p10_f": 56.5,
@@ -136,14 +136,14 @@
   {
    "date": "2026-12-18",
    "lead": 5,
-   "forecast_f": 57.5,
+   "forecast_f": 57.6,
    "normal_f": 56.1,
-   "anomaly_f": 1.4,
-   "air_mean_f": 46.0,
+   "anomaly_f": 1.5,
+   "air_mean_f": 46.8,
    "p25_f": 56.6,
-   "p75_f": 58.5,
-   "p10_f": 55.6,
-   "p90_f": 59.3
+   "p75_f": 58.6,
+   "p10_f": 55.7,
+   "p90_f": 59.4
   },
   {
    "date": "2026-12-19",
@@ -151,11 +151,11 @@
    "forecast_f": 56.9,
    "normal_f": 55.9,
    "anomaly_f": 1.0,
-   "air_mean_f": 44.0,
-   "p25_f": 55.8,
+   "air_mean_f": 44.1,
+   "p25_f": 55.9,
    "p75_f": 58.0,
-   "p10_f": 54.8,
-   "p90_f": 58.9
+   "p10_f": 54.9,
+   "p90_f": 59.0
   },
   {
    "date": "2026-12-20",
@@ -163,8 +163,8 @@
    "forecast_f": 56.5,
    "normal_f": 55.7,
    "anomaly_f": 0.8,
-   "air_mean_f": 47.3,
-   "p25_f": 55.3,
+   "air_mean_f": 46.3,
+   "p25_f": 55.4,
    "p75_f": 57.7,
    "p10_f": 54.2,
    "p90_f": 58.7
