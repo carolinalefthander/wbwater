@@ -1,7 +1,32 @@
 {
- "records": [],
+ "records": [
+  {
+   "run": "2026-12-13",
+   "lead": 1,
+   "target": "2026-12-14",
+   "observed_f": 59.16,
+   "forecast_f": 59.6,
+   "clim_f": 57.0,
+   "persist_f": 58.5,
+   "in50": false,
+   "in80": true
+  }
+ ],
  "summary": {
-  "n": 0
+  "n": 1,
+  "days": 1,
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "mae": 0.44,
+  "clim_mae": 2.16,
+  "persist_mae": 0.66,
+  "vs_clim_pct": 79.6,
+  "vs_persist_pct": 33.3,
+  "by_lead": {}
  },
- "coverage": {}
+ "coverage": {
+  "in50_pct": 0.0,
+  "in80_pct": 100.0,
+  "note": "these should land near 50 and 80; well above means the bands are too wide, well below means too narrow"
+ }
 }
