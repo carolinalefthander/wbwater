@@ -109,35 +109,96 @@
    "persist_f": 59.7,
    "in50": true,
    "in80": true
+  },
+  {
+   "run": "2026-12-13",
+   "lead": 5,
+   "target": "2026-12-18",
+   "observed_f": 58.38,
+   "forecast_f": 57.0,
+   "clim_f": 56.1,
+   "persist_f": 58.5,
+   "in50": false,
+   "in80": true
+  },
+  {
+   "run": "2026-12-14",
+   "lead": 4,
+   "target": "2026-12-18",
+   "observed_f": 58.38,
+   "forecast_f": 56.8,
+   "clim_f": 56.1,
+   "persist_f": 59.5,
+   "in50": false,
+   "in80": false
+  },
+  {
+   "run": "2026-12-15",
+   "lead": 3,
+   "target": "2026-12-18",
+   "observed_f": 58.38,
+   "forecast_f": 57.6,
+   "clim_f": 56.1,
+   "persist_f": 60.2,
+   "in50": false,
+   "in80": true
+  },
+  {
+   "run": "2026-12-16",
+   "lead": 2,
+   "target": "2026-12-18",
+   "observed_f": 58.38,
+   "forecast_f": 58.0,
+   "clim_f": 56.1,
+   "persist_f": 59.7,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-17",
+   "lead": 1,
+   "target": "2026-12-18",
+   "observed_f": 58.38,
+   "forecast_f": 57.7,
+   "clim_f": 56.1,
+   "persist_f": 58.2,
+   "in50": false,
+   "in80": true
   }
  ],
  "summary": {
-  "n": 10,
-  "days": 4,
+  "n": 15,
+  "days": 5,
   "first": "2026-12-14",
-  "last": "2026-12-17",
-  "mae": 0.67,
-  "clim_mae": 2.98,
-  "persist_mae": 0.95,
-  "vs_clim_pct": 77.4,
-  "vs_persist_pct": 29.1,
+  "last": "2026-12-18",
+  "mae": 0.77,
+  "clim_mae": 2.75,
+  "persist_mae": 0.94,
+  "vs_clim_pct": 72.0,
+  "vs_persist_pct": 17.9,
   "by_lead": {
    "1": {
-    "n": 4,
-    "mae": 0.54,
-    "clim_mae": 2.94,
-    "persist_mae": 0.65
+    "n": 5,
+    "mae": 0.57,
+    "clim_mae": 2.81,
+    "persist_mae": 0.55
    },
    "2": {
+    "n": 4,
+    "mae": 0.65,
+    "clim_mae": 2.97,
+    "persist_mae": 1.36
+   },
+   "3": {
     "n": 3,
-    "mae": 0.74,
-    "clim_mae": 3.2,
-    "persist_mae": 1.38
+    "mae": 0.83,
+    "clim_mae": 2.8,
+    "persist_mae": 1.49
    }
   }
  },
  "coverage": {
-  "in50_pct": 50.0,
+  "in50_pct": 40.0,
   "in80_pct": 80.0,
   "note": "these should land near 50 and 80; well above means the bands are too wide, well below means too narrow"
  }
