@@ -1,17 +1,17 @@
 {
- "issued_utc": "2026-12-19T06:51:57+00:00",
+ "issued_utc": "2026-12-19T09:40:08+00:00",
  "station": "JMPN7",
  "station_name": "Johnnie Mercers Pier",
  "nws_office": "ILM",
  "days_published": 7,
  "short_by": 0,
  "latest_ob": {
-  "time_utc": "2026-12-19T06:00:00+00:00",
-  "water_f": 58.1
+  "time_utc": "2026-12-19T09:00:00+00:00",
+  "water_f": 57.9
  },
  "init": {
   "date": "2026-12-19",
-  "water_f": 58.3,
+  "water_f": 58.2,
   "normal_f": 55.9
  },
  "recent": [
@@ -82,7 +82,7 @@
   },
   {
    "date": "2026-12-19",
-   "water_f": 58.3,
+   "water_f": 58.2,
    "normal_f": 55.9
   }
  ],
@@ -90,15 +90,15 @@
   {
    "date": "2026-12-20",
    "lead": 1,
-   "forecast_f": 57.3,
+   "forecast_f": 57.2,
    "normal_f": 55.7,
-   "anomaly_f": 1.6,
+   "anomaly_f": 1.5,
    "air_mean_f": 43.0,
    "air_max_f": 52.0,
    "p25_f": 56.9,
    "p75_f": 57.6,
-   "p10_f": 56.5,
-   "p90_f": 58.0
+   "p10_f": 56.4,
+   "p90_f": 57.9
   },
   {
    "date": "2026-12-21",
@@ -108,73 +108,73 @@
    "anomaly_f": 1.2,
    "air_mean_f": 50.5,
    "air_max_f": 59.0,
-   "p25_f": 56.2,
+   "p25_f": 56.1,
    "p75_f": 57.3,
-   "p10_f": 55.6,
+   "p10_f": 55.5,
    "p90_f": 57.8
   },
   {
    "date": "2026-12-22",
    "lead": 3,
-   "forecast_f": 56.7,
+   "forecast_f": 56.6,
    "normal_f": 55.3,
-   "anomaly_f": 1.4,
+   "anomaly_f": 1.3,
    "air_mean_f": 55.4,
    "air_max_f": 64.0,
    "p25_f": 56.0,
    "p75_f": 57.4,
    "p10_f": 55.3,
-   "p90_f": 58.1
+   "p90_f": 58.0
   },
   {
    "date": "2026-12-23",
    "lead": 4,
-   "forecast_f": 58.0,
+   "forecast_f": 57.9,
    "normal_f": 55.1,
    "anomaly_f": 2.8,
    "air_mean_f": 65.2,
    "air_max_f": 68.0,
    "p25_f": 57.2,
    "p75_f": 58.7,
-   "p10_f": 56.5,
-   "p90_f": 59.4
+   "p10_f": 56.4,
+   "p90_f": 59.3
   },
   {
    "date": "2026-12-24",
    "lead": 5,
    "forecast_f": 58.9,
    "normal_f": 54.9,
-   "anomaly_f": 4.0,
-   "air_mean_f": 67.8,
-   "air_max_f": 69.0,
-   "p25_f": 58.2,
+   "anomaly_f": 3.9,
+   "air_mean_f": 67.7,
+   "air_max_f": 68.0,
+   "p25_f": 58.1,
    "p75_f": 59.7,
-   "p10_f": 57.4,
-   "p90_f": 60.5
+   "p10_f": 57.3,
+   "p90_f": 60.4
   },
   {
    "date": "2026-12-25",
    "lead": 6,
    "forecast_f": 58.8,
    "normal_f": 54.8,
-   "anomaly_f": 4.1,
-   "air_mean_f": 56.9,
+   "anomaly_f": 4.0,
+   "air_mean_f": 56.8,
    "air_max_f": 66.0,
    "p25_f": 58.0,
-   "p75_f": 59.8,
-   "p10_f": 57.2,
-   "p90_f": 60.5
+   "p75_f": 59.7,
+   "p10_f": 57.1,
+   "p90_f": 60.4
   },
   {
    "date": "2026-12-26",
    "lead": 7,
    "forecast_f": 57.6,
    "normal_f": 54.6,
-   "anomaly_f": 3.1,
+   "anomaly_f": 3.0,
    "air_mean_f": 45.4,
    "air_max_f": 50.0,
    "p25_f": 56.7,
-   "p75_f": 58.6,
+   "p75_f": 58.5,
    "p10_f": 55.8,
    "p90_f": 59.4
   }
