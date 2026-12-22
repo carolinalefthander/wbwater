@@ -1,13 +1,13 @@
 {
- "issued_utc": "2026-12-22T01:00:53+00:00",
+ "issued_utc": "2026-12-22T03:52:51+00:00",
  "station": "JMPN7",
  "station_name": "Johnnie Mercers Pier",
  "nws_office": "ILM",
  "days_published": 7,
  "short_by": 0,
  "latest_ob": {
-  "time_utc": "2026-12-22T00:00:00+00:00",
-  "water_f": 57.4
+  "time_utc": "2026-12-22T03:00:00+00:00",
+  "water_f": 57.2
  },
  "init": {
   "date": "2026-12-21",
