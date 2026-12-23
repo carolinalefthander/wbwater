@@ -461,66 +461,143 @@
    "persist_f": 56.4,
    "in50": false,
    "in80": false
+  },
+  {
+   "run": "2026-12-16",
+   "lead": 7,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.3,
+   "clim_f": 55.1,
+   "persist_f": 59.7,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-17",
+   "lead": 6,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.2,
+   "clim_f": 55.1,
+   "persist_f": 58.2,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-18",
+   "lead": 5,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.6,
+   "clim_f": 55.1,
+   "persist_f": 58.3,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-19",
+   "lead": 4,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.5,
+   "clim_f": 55.1,
+   "persist_f": 57.9,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-20",
+   "lead": 3,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 56.7,
+   "clim_f": 55.1,
+   "persist_f": 56.3,
+   "in50": false,
+   "in80": true
+  },
+  {
+   "run": "2026-12-21",
+   "lead": 2,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.3,
+   "clim_f": 55.1,
+   "persist_f": 56.4,
+   "in50": true,
+   "in80": true
+  },
+  {
+   "run": "2026-12-22",
+   "lead": 1,
+   "target": "2026-12-23",
+   "observed_f": 57.52,
+   "forecast_f": 57.9,
+   "clim_f": 55.1,
+   "persist_f": 57.2,
+   "in50": false,
+   "in80": true
   }
  ],
  "summary": {
-  "n": 42,
-  "days": 9,
+  "n": 49,
+  "days": 10,
   "first": "2026-12-14",
-  "last": "2026-12-22",
-  "mae": 0.79,
-  "clim_mae": 1.93,
-  "persist_mae": 1.46,
-  "vs_clim_pct": 59.2,
-  "vs_persist_pct": 46.0,
+  "last": "2026-12-23",
+  "mae": 0.72,
+  "clim_mae": 2.0,
+  "persist_mae": 1.39,
+  "vs_clim_pct": 64.1,
+  "vs_persist_pct": 48.3,
   "by_lead": {
    "1": {
-    "n": 9,
-    "mae": 0.55,
-    "clim_mae": 2.23,
-    "persist_mae": 0.56
+    "n": 10,
+    "mae": 0.54,
+    "clim_mae": 2.25,
+    "persist_mae": 0.54
    },
    "2": {
-    "n": 8,
-    "mae": 0.7,
-    "clim_mae": 2.24,
-    "persist_mae": 1.24
+    "n": 9,
+    "mae": 0.64,
+    "clim_mae": 2.26,
+    "persist_mae": 1.23
    },
    "3": {
-    "n": 7,
-    "mae": 0.75,
-    "clim_mae": 2.06,
-    "persist_mae": 1.45
+    "n": 8,
+    "mae": 0.76,
+    "clim_mae": 2.11,
+    "persist_mae": 1.42
    },
    "4": {
-    "n": 6,
-    "mae": 0.82,
-    "clim_mae": 1.77,
-    "persist_mae": 1.54
+    "n": 7,
+    "mae": 0.71,
+    "clim_mae": 1.87,
+    "persist_mae": 1.37
    },
    "5": {
-    "n": 5,
-    "mae": 1.04,
-    "clim_mae": 1.66,
-    "persist_mae": 1.86
+    "n": 6,
+    "mae": 0.88,
+    "clim_mae": 1.79,
+    "persist_mae": 1.68
    },
    "6": {
-    "n": 4,
-    "mae": 1.08,
-    "clim_mae": 1.51,
-    "persist_mae": 2.37
+    "n": 5,
+    "mae": 0.93,
+    "clim_mae": 1.69,
+    "persist_mae": 2.03
    },
    "7": {
-    "n": 3,
-    "mae": 0.93,
-    "clim_mae": 1.19,
-    "persist_mae": 2.71
+    "n": 4,
+    "mae": 0.75,
+    "clim_mae": 1.5,
+    "persist_mae": 2.58
    }
   }
  },
  "coverage": {
-  "in50_pct": 47.6,
-  "in80_pct": 78.6,
+  "in50_pct": 51.0,
+  "in80_pct": 81.6,
   "note": "these should land near 50 and 80; well above means the bands are too wide, well below means too narrow"
  }
 }
