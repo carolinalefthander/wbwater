@@ -1,12 +1,12 @@
 {
- "issued_utc": "2026-12-25T21:40:15+00:00",
+ "issued_utc": "2026-12-26T00:59:56+00:00",
  "station": "JMPN7",
  "station_name": "Johnnie Mercers Pier",
  "nws_office": "ILM",
  "days_published": 7,
  "short_by": 0,
  "latest_ob": {
-  "time_utc": "2026-12-25T20:54:00+00:00",
+  "time_utc": "2026-12-26T00:00:00+00:00",
   "water_f": 57.4
  },
  "init": {
@@ -93,7 +93,7 @@
    "forecast_f": 56.5,
    "normal_f": 54.6,
    "anomaly_f": 1.9,
-   "air_mean_f": 40.9,
+   "air_mean_f": 41.0,
    "air_max_f": 50.0,
    "p25_f": 56.1,
    "p75_f": 56.8,
@@ -129,7 +129,7 @@
   {
    "date": "2026-12-29",
    "lead": 4,
-   "forecast_f": 55.3,
+   "forecast_f": 55.2,
    "normal_f": 54.1,
    "anomaly_f": 1.2,
    "air_mean_f": 45.3,
