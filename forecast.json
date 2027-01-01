@@ -1,17 +1,17 @@
 {
- "issued_utc": "2027-01-01T14:46:04+00:00",
+ "issued_utc": "2027-01-01T15:50:52+00:00",
  "station": "JMPN7",
  "station_name": "Johnnie Mercers Pier",
  "nws_office": "ILM",
  "days_published": 7,
  "short_by": 0,
  "latest_ob": {
-  "time_utc": "2027-01-01T14:00:00+00:00",
+  "time_utc": "2027-01-01T15:00:00+00:00",
   "water_f": 53.2
  },
  "init": {
   "date": "2027-01-01",
-  "water_f": 54.2,
+  "water_f": 54.1,
   "normal_f": 53.5
  },
  "recent": [
@@ -82,7 +82,7 @@
   },
   {
    "date": "2027-01-01",
-   "water_f": 54.2,
+   "water_f": 54.1,
    "normal_f": 53.5
   }
  ],
@@ -95,9 +95,9 @@
    "anomaly_f": 0.3,
    "air_mean_f": 46.0,
    "air_max_f": 55.0,
-   "p25_f": 53.4,
-   "p75_f": 54.1,
-   "p10_f": 53.0,
+   "p25_f": 53.3,
+   "p75_f": 54.0,
+   "p10_f": 52.9,
    "p90_f": 54.4
   },
   {
@@ -105,12 +105,12 @@
    "lead": 2,
    "forecast_f": 53.2,
    "normal_f": 53.2,
-   "anomaly_f": -0.0,
+   "anomaly_f": -0.1,
    "air_mean_f": 45.3,
    "air_max_f": 52.0,
    "p25_f": 52.7,
    "p75_f": 53.8,
-   "p10_f": 52.1,
+   "p10_f": 52.0,
    "p90_f": 54.3
   },
   {
@@ -124,25 +124,25 @@
    "p25_f": 52.1,
    "p75_f": 53.5,
    "p10_f": 51.4,
-   "p90_f": 54.2
+   "p90_f": 54.1
   },
   {
    "date": "2027-01-05",
    "lead": 4,
    "forecast_f": 52.7,
    "normal_f": 53.0,
-   "anomaly_f": -0.2,
+   "anomaly_f": -0.3,
    "air_mean_f": 48.5,
    "air_max_f": 58.0,
    "p25_f": 52.0,
    "p75_f": 53.5,
-   "p10_f": 51.3,
+   "p10_f": 51.2,
    "p90_f": 54.2
   },
   {
    "date": "2027-01-06",
    "lead": 5,
-   "forecast_f": 53.1,
+   "forecast_f": 53.0,
    "normal_f": 52.8,
    "anomaly_f": 0.2,
    "air_mean_f": 53.9,
@@ -157,7 +157,7 @@
    "lead": 6,
    "forecast_f": 53.6,
    "normal_f": 52.7,
-   "anomaly_f": 0.9,
+   "anomaly_f": 0.8,
    "air_mean_f": 55.7,
    "air_max_f": 60.0,
    "p25_f": 52.7,
@@ -170,10 +170,10 @@
    "lead": 7,
    "forecast_f": 53.7,
    "normal_f": 52.6,
-   "anomaly_f": 1.2,
+   "anomaly_f": 1.1,
    "air_mean_f": 53.4,
    "air_max_f": 60.0,
-   "p25_f": 52.9,
+   "p25_f": 52.8,
    "p75_f": 54.7,
    "p10_f": 51.9,
    "p90_f": 55.5
